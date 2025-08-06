@@ -25,3 +25,12 @@ Run
 terbr
 ```
 for detailed usage
+
+echo -e "Usage: $(basename $0) -[hvVbr] "
+  echo -e "Create Termux Backup and Restore it.\n"
+  echo -e "    -b           Take backup"
+  echo -e "    -r [FILE]    Restore backup"
+  echo -e "    -p           List Installed Packages"
+  echo -e "    -v           Verbose output"
+  echo -e "    -h           Print usage"
+  echo -e "    -V           Print version"
